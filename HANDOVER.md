@@ -23,7 +23,7 @@ If your Claude can't open this repo, add `HANDOVER.md`, `DESIGN.md` and `docs/si
 
 ## The idea
 
-The site moves from *informing* people to *drawing them in*. A visitor walks up a path to a church, meets Dave, follows a blue line through the workshop, and picks a door. The detailed information sits behind those doors, once they're interested.
+The site moves from *informing* people to *drawing them in*. A visitor walks up a path to a church, meets Dave, follows a blue line through the workshop, hears from Grant, and picks a door. The detailed information sits behind those doors, once they're interested.
 
 ## How it's split
 
@@ -112,7 +112,7 @@ That address shows the `live` version. To see changes that aren't published yet,
 ## What still needs checking on the hidden page
 
 - A real iPhone and a real Android phone
-- The Meet Dave film uploaded to a real Squarespace Video block in the `film` section: play button shows, plays on the page, no new tab
+- Both films uploaded to real Squarespace Video blocks, in the `film` and `film-2` sections: play button shows, plays on the page, no new tab
 - `results`, `doors`, `hero`, `steps`, `cards`, `quotes` and `logos` with real Squarespace blocks
 - How the page feels to edit. The motion turns itself off inside the editor, so you should see a plain page there.
 
@@ -124,6 +124,6 @@ The site already runs a Google Ads tag, a quiz fix, a welcome pop-up and site-wi
 
 1. **The public link is on** (December 23, 2026). The repo is public, so never put anything private in it.
 2. **Grant builds the hidden pages and approves them.**
-3. **The Meet Dave film is uploaded to Squarespace** and plays on the page. The steps are in the setup guide.
+3. **Both films are uploaded to Squarespace** and play on the page: Meet Dave near the top, God Gave You a Story above the doors. The steps are in the setup guide.
 4. **Grant decides whether the welcome pop-up stays off the new home page.** It would cover the church walk.
-5. **The film gets Grant's own voice.** The narrator now is an AI stand-in.
+5. **The Meet Dave film gets Grant's own voice.** Its narrator now is an AI stand-in. God Gave You a Story already has his voice.

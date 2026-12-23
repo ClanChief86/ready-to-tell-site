@@ -102,7 +102,8 @@ Motion explains or guides. If it only decorates, leave it out.
 - Words must be readable without waiting for motion.
 - When a visitor's device asks for reduced motion, show the finished state with no movement.
 - Every video shows a round white play button in the middle of its picture. Without one it looks like a photo. On Squarespace, use a Video block, not an Image block with a link.
-- Videos play where they sit on the page. Never send a visitor to another tab, page or website to watch one. The Meet Dave film is uploaded to Squarespace itself.
+- Videos play where they sit on the page. Never send a visitor to another tab, page or website to watch one. Our own films are uploaded to Squarespace itself.
+- In a film, hold the last picture until the voice finishes. If the voice says a web address, show it on screen.
 - Never show a photo wider than its file. For a photo that fills half the page, upload one at least 1,500 pixels wide.
 - No sound, no autoplay, nothing that takes over the scroll wheel.
 

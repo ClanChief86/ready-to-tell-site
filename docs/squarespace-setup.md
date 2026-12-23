@@ -55,7 +55,8 @@ Add sections in this order, using regular Text, Button, Image and Video blocks. 
 4. The books, one Image block per cover, all the same height
 5. The results
 6. The rest of the home page, from the site plan
-7. The doors
+7. Grant's film, God Gave You a Story, uploaded to Squarespace (steps below)
+8. The doors
 
 The preview page has sample wording for all of it. Use it, change it or replace it.
 
@@ -76,11 +77,21 @@ Squarespace gives every plan 30 minutes of video storage and allows files up to 
 
 When Grant records the narration, upload the new version to the same block.
 
+### The God Gave You a Story film
+
+This one is already in Grant's own voice. It sits just above the doors on the home page, because it ends with "Find your next step."
+
+1. Download the [film with captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/55ae7ca5-1ae2-4cb9-999a-443309308a48.mp4). It's about 27 MB.
+2. Follow steps 2 to 6 above in its own section. Use `preview/images/film-story-poster.webp` as the featured image.
+3. Name the section `film-2`.
+
+Together the two films use about two minutes of the 30.
+
 ## 3. Name the sections
 
 In the editor, move your mouse over a section and click **Edit Section** on the right. In the **Design** tab, **Anchor Link** is at the bottom. Type the name exactly, without the `#`:
 
-`walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `doors`
+`walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `film-2` `doors`
 
 ## 4. The public link (already done)
 

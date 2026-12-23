@@ -4,7 +4,7 @@ You asked how the Dave film came together so quickly. The trick is that Claude r
 
 ## One-time setup
 
-1. Get a Higgsfield account. It runs on credits. The Dave film used about 473.
+1. Get a Higgsfield account. It runs on credits. The Dave film used about 473. Your 37-second film used about 127.
 2. In Claude, open your connectors and add Higgsfield.
 3. Ask Claude, "What's my Higgsfield balance?" If it answers, you're connected.
 
@@ -52,3 +52,24 @@ For the website, download the film and upload the file to Squarespace, in the Vi
 8. So when Monday comes again, Dave leans in and shares what Jesus did for him, because now, he is ready to tell.
 
 End card: Be ready to tell your story. rd2tell.com
+
+## The God Gave You a Story film
+
+37 seconds, in Grant's own voice, made December 23, 2026. It uses the same Dave, coworker and sets.
+
+- [With captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/55ae7ca5-1ae2-4cb9-999a-443309308a48.mp4)
+- [Without captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/6c833453-7521-40ac-adbb-260846f74dc6.mp4)
+
+On the website it goes in the `film-2` section, just above the doors. The steps are in the [setup guide](squarespace-setup.md#the-god-gave-you-a-story-film).
+
+### What Grant says
+
+God gave you a story. Are you ready to tell it? Because one day someone will ask. You don't need a script. Dave wasn't ready either. In one Saturday morning, find your voice, write your story, spot the moment a heart opens, and practice with friends. Then keep growing with books and tools to help you share your faith, one conversation at a time. Ready to tell. Find your next step at rd2tell.com.
+
+### What worked, for next time
+
+- **Start with the voice.** A phone voice memo was enough. The pictures were cut to fit Grant's pauses, so his pacing never changed.
+- **One still for each shot,** then one 4 to 9 second moving scene from each still. It cost far less than the first film.
+- **Hold the last picture** until the voice finishes, then about two seconds more.
+- **Show the web address** while it's being said. Add words like that after the scene is made. Don't ask the video tool to draw them.
+- **Check the blue line's color.** Two scenes drifted toward teal and had to be corrected to `#2F86F6`.

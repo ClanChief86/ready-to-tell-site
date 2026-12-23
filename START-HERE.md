@@ -12,7 +12,7 @@ You don't need to know code or AI to do this. Follow the steps in order. If you 
 |---|---|
 | Reads the plan and tells you the next step | Sign in to Squarespace, GitHub and Claude |
 | Fills in wording and settings in Squarespace through your browser, while you watch | Say yes or no when Claude asks |
-| Names the sections, pastes the one line of code, checks the page | Upload the Meet Dave film, book covers and your photos |
+| Names the sections, pastes the one line of code, checks the page | Upload the two films, book covers and your photos |
 | Finds out why something looks wrong | Drag blocks into place when Claude struggles with it |
 | Changes how things move | Check it on your own phone |
 | | Decide when a page goes live |
