@@ -114,9 +114,14 @@ To see the preview, download the repo, run `python3 -m http.server` in its main 
 - `results`, `doors`, `hero`, `steps`, `cards`, `quotes` and `logos` with real Squarespace blocks
 - How the page feels to edit. The motion turns itself off inside the editor, so you should see a plain page there.
 
+## Already in Grant's Squarespace
+
+The site already runs a Google Ads tag, a quiz fix, a welcome pop-up and site-wide styling. Read "What's already in Grant's Squarespace" in `docs/squarespace-setup.md` before touching any code box. Add to it. Never replace it.
+
 ## Before it can go live
 
 1. **Adam turns on the public link.** Squarespace can only load the code from a public address, and this repo is private right now. The steps are in the setup guide.
 2. **Grant builds the hidden pages and approves them.**
 3. **The Meet Dave film is uploaded to Squarespace** and plays on the page. The steps are in the setup guide.
-4. **The film gets Grant's own voice.** The narrator now is an AI stand-in.
+4. **Grant decides whether the welcome pop-up stays off the new home page.** It would cover the church walk.
+5. **The film gets Grant's own voice.** The narrator now is an AI stand-in.

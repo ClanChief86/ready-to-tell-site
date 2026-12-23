@@ -4,13 +4,44 @@ Grant does this part, with his Claude helping. **Work on a hidden page.** The li
 
 Squarespace moves its menus around now and then. If a name here doesn't match, look for the closest one.
 
+## What's already in Grant's Squarespace
+
+Adam's Claude looked inside on December 23, 2026 and changed nothing. Read this before touching any code box.
+
+**Site-wide header code** (`Pages > Custom Code > Code Injection > Header`) already holds three things. **Never clear or replace that box.**
+
+| What's there | What it does | Watch out |
+|---|---|---|
+| Google tag | Tracks Grant's Google Ads | Losing it breaks ad tracking |
+| Quiz fix | Hides the results form until the quiz is finished | It only works at the address `/evangelism-quiz`. Keep that address. |
+| Welcome pop-up | Shows "Everyday Evangelism Workshop" with church logos on a visitor's first visit | It appears on new hidden pages too, and would cover the church walk on the new home page |
+
+**About the pop-up**
+
+- It shows once per browser. In a private window it comes back every time, so close it and carry on testing.
+- It's already kept off `/heaven`, `/quiz-thank-you` and `/messiah`.
+- Ask Grant before the new home page goes live: keep the pop-up off the home page? We suggest yes, because the church walk is the welcome now.
+- **For Claude:** the pages it skips are in `EXCLUDED_PATHS`. Don't add an empty entry or `/` for the home page. The way that list is checked, it would turn the pop-up off everywhere. Test for the home page by itself.
+
+**Custom CSS** (`Pages > Custom Code > Custom CSS`) already styles the whole site:
+
+- Sections using the bright color theme get a navy gradient, whatever background you pick. Use a light theme for the three walk sections and any cream or white section.
+- The header is a navy band with a thin gold line on every page except the current home page. The new home page will get the band too.
+- The rest styles the old code-built pages. Leave it until every old page is replaced.
+
+**Old pages under Not Linked:** Grant keeps backups there, some switched off (grayed out). Don't build on them or delete them. Make a new page.
+
 ## Before you start
 
 In **Site Styles**, set the fonts and colors from [DESIGN.md](../DESIGN.md) once. Then every new page starts out right. Site Styles change the live site too, so compare a few live pages before you save.
 
 ## 1. Make a hidden page
 
-In **Pages**, add a blank page under **Not Linked**. Call it `Home test`. Visitors won't find it in your menu.
+In **Pages**, scroll down to **Not Linked**, click **+**, and add a blank page. Call it `Home test`. Visitors won't find it in your menu.
+
+Hover over the page's name and click the gear to open **Page Settings**. Under **General**, **Enable Page** has to be on before you can see the page in a private window. Under **SEO**, hide it from search engines while you're testing.
+
+In the editor, the top left has **Publish**, **Save** and **Exit**. On this hidden page, publishing is safe. Before you click it, check that the name at the top of the screen is your hidden page.
 
 ## 2. Build the sections with normal blocks
 
@@ -47,7 +78,7 @@ When Grant records the narration, upload the new version to the same block.
 
 ## 3. Name the sections
 
-Click a section, choose **Edit Section**, and find **Anchor Link**. Type the name exactly:
+In the editor, move your mouse over a section and click **Edit Section** on the right. In the **Design** tab, **Anchor Link** is at the bottom. Type the name exactly, without the `#`:
 
 `walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `doors`
 
@@ -60,7 +91,7 @@ In the GitHub repo:
 
 ## 5. Add one line of code
 
-On the hidden page only: **Page Settings > Advanced > Page Header Code Injection**. Paste this and save:
+On the hidden page only: click the gear beside its name in **Pages**, then **Advanced > Page Header Code Injection**. Paste this and save:
 
 ```html
 <script src="https://clanchief86.github.io/ready-to-tell-site/animations/rtt.js" defer></script>
@@ -68,7 +99,7 @@ On the hidden page only: **Page Settings > Advanced > Page Header Code Injection
 
 You won't need to paste it again. When the code is updated and published, the page picks it up, usually within about 10 minutes.
 
-Code Injection needs a Squarespace Core plan or higher, or one of the older plans that included it.
+Your plan allows this. The site already uses Code Injection.
 
 ## 6. Look at it
 
@@ -82,7 +113,14 @@ Then check it on your phone:
 
 ## 7. Go live
 
-Once several pages are ready, move the line from step 5 to the site-wide spot: **Settings > Advanced > Code Injection > Header**. Delete it from the single pages. Pages with no section names aren't affected.
+Once several pages are ready, move the line from step 5 to the site-wide spot. In **Pages**, scroll to the bottom and open **Custom Code > Code Injection**.
+
+1. Copy everything in the **Header** box into a document first, as a backup.
+2. Click at the very end of the box, after the last `</script>`, and press Enter.
+3. Paste the line there and save. **Don't delete anything already in the box.**
+4. Check that the quiz still works and the pop-up still shows.
+
+Then delete the line from the single pages. Pages with no section names aren't affected.
 
 When you're happy with the home page, set the hidden one as your home page. Keep the old home page under Not Linked for a few weeks so you can switch back.
 

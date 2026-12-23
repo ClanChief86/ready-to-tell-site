@@ -69,6 +69,7 @@ Before moving any of them, copy its code somewhere safe. After moving it, test i
 | `/holding` | A storage page. Hide it? |
 | `/home-1-1-1-2` | The announcement template. Give it a real address, like `/announcements`? |
 | `/connect` and `/certificate` | The devotional sends readers to both, but neither page exists. Build them? |
+| Welcome pop-up | Keep it off the new home page? It would cover the church walk. |
 | Testimonials | "Read More Testimonials" on the home page goes to Before the Harvest. Build a testimonials page? |
 
 **Details that don't match from page to page.** Pick one answer, then use it everywhere:

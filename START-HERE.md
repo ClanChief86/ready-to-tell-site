@@ -21,7 +21,7 @@ Claude is good at words, settings and finding problems. It's slower at dragging 
 
 - **A computer with Google Chrome.** Not a phone or tablet.
 - **A paid Claude plan.** Start with **Pro**, $20 a month. Move up to **Max**, $100 a month, only if you keep running out of usage.
-- **A Squarespace plan that allows Code Injection:** Core, Plus, Advanced, or an older Business or Commerce plan. Look under **Settings > Billing**. Your site already runs custom code, so you probably have it.
+- **Your Squarespace plan is fine.** It already allows the kind of code this needs.
 
 ## 2. Choose the model and the effort
 
@@ -68,6 +68,7 @@ Work only on hidden pages in Squarespace, under Not Linked.
 Ask me before you save anything visitors could see, delete anything,
 change Site Styles, or change the home page.
 Never touch billing, domains or passwords.
+Never clear or replace what's already in Code Injection or Custom CSS.
 If you aren't sure something worked, say so.
 ```
 
@@ -87,7 +88,7 @@ Then add the one line of code to that page only.
 Use Claude in Chrome. Show me each step before you do it.
 ```
 
-Open the page in a **private window** and on your phone.
+Open the page in a **private window** and on your phone. Your welcome pop-up will show first. That's normal, so just close it.
 
 - **The words glide in and the cards rise:** everything is connected. Go to step 6.
 - **Nothing moves:** paste this: `Nothing moves on my test page. Go through "If something looks wrong" in docs/squarespace-setup.md with me.`
@@ -126,10 +127,11 @@ Your *Messiah?* page already works. Don't rush a new one for the January 1 launc
 Do this only when you're happy with the page on your computer **and** your phone.
 
 1. Tell Adam it's ready, so a second person looks at it.
-2. Paste this: `Walk me through swapping this page in at the same web address. Keep the old page under Not Linked so I can switch back.`
-3. Click through the live page yourself.
+2. For the home page, decide whether the welcome pop-up should stay off it. We suggest yes, because it would cover the church walk.
+3. Paste this: `Walk me through swapping this page in at the same web address. Keep the old page under Not Linked so I can switch back.`
+4. Click through the live page yourself.
 
-**If something goes wrong,** put the old page back. If the motion is the problem, delete the one line of code. The page still works without it.
+**If something goes wrong,** put the old page back. If the motion is the problem, delete **only our one line** of code. The page still works without it.
 
 ## Changing the motion later
 
