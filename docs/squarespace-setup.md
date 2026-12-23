@@ -4,11 +4,17 @@ Grant does this part, with his Claude helping. **Work on a hidden page.** The li
 
 Squarespace moves its menus around now and then. If a name here doesn't match, look for the closest one.
 
+## Before you start
+
+In **Site Styles**, set the fonts and colors from [DESIGN.md](../DESIGN.md) once. Then every new page starts out right. Site Styles change the live site too, so compare a few live pages before you save.
+
 ## 1. Make a hidden page
 
 In **Pages**, add a blank page under **Not Linked**. Call it `Home test`. Visitors won't find it in your menu.
 
 ## 2. Build the sections with normal blocks
+
+This example is the home page. For any other page, use its row in [site-plan.md](site-plan.md) and its preview page.
 
 Add sections in this order, using regular Text, Button, Image and Video blocks. Don't use Code blocks. That's what keeps it easy to edit.
 
@@ -17,7 +23,8 @@ Add sections in this order, using regular Text, Button, Image and Video blocks. 
 3. The workshop, with photos and text alternating sides
 4. The books, one Image block per cover, all the same height
 5. The results
-6. The doors
+6. The rest of the home page, from the site plan
+7. The doors
 
 The preview page has sample wording for all of it. Use it, change it or replace it.
 
@@ -60,7 +67,9 @@ Then check it on your phone:
 
 ## 7. Go live
 
-When you're happy with it, set the hidden page as your home page. Keep the old home page under Not Linked for a few weeks so you can switch back.
+Once several pages are ready, move the line from step 5 to the site-wide spot: **Settings > Advanced > Code Injection > Header**. Delete it from the single pages. Pages with no section names aren't affected.
+
+When you're happy with the home page, set the hidden one as your home page. Keep the old home page under Not Linked for a few weeks so you can switch back.
 
 ## If something looks wrong
 

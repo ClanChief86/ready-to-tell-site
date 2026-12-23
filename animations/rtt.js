@@ -13,7 +13,15 @@
      books                       book cover images become turning 3D books
      results                     percentages count up, with a bar under each
      doors                       text blocks that contain a link become doors
+     hero                        top of an inside page: words settle in, a blue line sweeps under them
+     steps                       text blocks become numbered steps on one blue line
+     cards                       text blocks become cards that rise in turn
+     quotes                      text blocks become quotes on paper notes
+     logos                       a row of logos fades in, one after another
      rise                        everything in the section glides up gently
+
+   In steps and cards, a text block counts if it starts with a Heading 3.
+   Before adding a new kind of motion, read DESIGN.md.
 
    Need the same one twice on a page? Add a number: rise-1, rise-2.
    Take the name off a section and it goes back to being a normal section.
@@ -44,6 +52,7 @@ const SETTINGS = {
     spines: ['#1D4B9A', '#A8432C', '#4B4A33', '#B67A22'], // used if a cover's own color can't be read
   },
   results: { seconds: 1.4 },
+  steps: { firstNumber: 1 },
   progressBar: true,        // thin blue line across the top of the window
 };
 
@@ -130,6 +139,28 @@ const CSS = `
 .rtt-door a.rtt-whole::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .rtt-door:hover,.rtt-door:focus-within{box-shadow:0 22px 60px rgba(247,201,104,.5);filter:brightness(1.04)}
 .rtt-door:focus-within{outline:3px solid ${C.line};outline-offset:4px}
+/* hero */
+.rtt-sweep{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(46px,7vw,110px);z-index:0;pointer-events:none;clip-path:inset(-40px 100% -40px 0);transition:clip-path 1.6s cubic-bezier(.3,.1,.2,1) .25s}
+.rtt-sweep path{fill:none;stroke:${C.line};stroke-width:6;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 7px rgba(111,177,255,.7))}
+.rtt-sweep.rtt-go{clip-path:inset(-40px 0 -40px 0)}
+.rtt-settle{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rtt-settle.rtt-go{opacity:1;transform:none}
+/* steps */
+.rtt-step{position:relative;padding-top:66px!important}
+.rtt-column .rtt-step{padding:4px 0 0 68px!important}
+.rtt-num{position:absolute;left:0;top:0;width:48px;height:48px;box-sizing:border-box;border-radius:50%;border:3px solid ${C.line};background:#fff;color:${C.navy};font:700 20px/42px Georgia,serif;text-align:center;transition:background .35s,color .35s,box-shadow .35s}
+.rtt-num.rtt-on2{background:${C.navy};border-color:${C.navy};color:#fff;box-shadow:0 0 0 6px rgba(47,134,246,.2)}
+/* cards */
+.rtt-card{position:relative;height:100%;box-sizing:border-box;padding:28px 26px 30px!important;border-radius:16px;background:#fff;box-shadow:0 14px 40px rgba(21,36,68,.13);transition:box-shadow .3s}
+.rtt-card :is(h1,h2,h3,h4){color:${C.navy}!important}.rtt-card :is(p,li){color:#1B2A42!important}.rtt-card a{color:${C.navy}!important}
+.rtt-card a.rtt-whole::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.rtt-card.rtt-link:hover,.rtt-card.rtt-link:focus-within{box-shadow:0 22px 56px rgba(21,36,68,.24)}
+.rtt-card.rtt-link:focus-within{outline:3px solid ${C.line};outline-offset:4px}
+/* quotes */
+.rtt-note{position:relative;height:100%;box-sizing:border-box;padding:52px 26px 26px!important;border-radius:4px 4px 22px 4px;background:#FFFDF6;box-shadow:0 16px 40px rgba(21,36,68,.16)}
+.rtt-note::before{content:"";position:absolute;left:26px;top:28px;width:52px;height:6px;border-radius:9px;background:${C.line}}
+.rtt-note :is(p,h1,h2,h3,h4,blockquote){color:#1B2A42!important}
+@media(min-width:768px){.rtt-card,.rtt-note,.rtt-door{margin-inline:6px}}
 /* progress */
 .rtt-progress{position:fixed;left:0;top:0;width:100%;height:3px;z-index:9999;pointer-events:none;background:${C.line};box-shadow:0 0 12px #6fb1ff;transform:scaleX(0);transform-origin:0 0}
 `;
@@ -430,11 +461,106 @@ function rise(section) {
   }));
 }
 
+/* Text blocks that start with a Heading 3. The section's own title and intro are left alone. */
+const titled = section => [...section.querySelectorAll(Q.text)].filter(b => {
+  const first = b.querySelector('h1,h2,h3,h4,p');
+  return first && first.tagName === 'H3';
+});
+const face = block => block.querySelector('.sqs-block-content') || block;
+/* Rises into place once, one after another. `turn` adds a small tilt that straightens out. */
+function arrive(block, i, turn = 0) {
+  if (calm) return;
+  const f = face(block);
+  onScroll.push(() => {
+    const t = ease(clamp((vh() * .97 - box(block).top - (i % 4) * 28) / (vh() * .34)));
+    f.style.opacity = clamp(t * 1.6);
+    f.style.transform = t >= 1 && !turn ? '' : `translateY(${(1 - t) * 44}px) rotate(${turn * (1 + (1 - t) * 4)}deg)`;
+  });
+}
+
+/* ================================================================== HERO */
+function hero(section) {
+  const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'), path = document.createElementNS(NS, 'path');
+  svg.setAttribute('class', 'rtt-sweep'); svg.setAttribute('viewBox', '0 0 100 10'); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
+  path.setAttribute('d', 'M-2 1.5C22 10.5 60 9.6 102 5.2');
+  svg.append(path); section.insertBefore(svg, section.querySelector(':scope > .content-wrapper'));
+  const blocks = calm ? [] : [...section.querySelectorAll(Q.block)];
+  blocks.forEach((b, i) => { b.classList.add('rtt-settle'); b.style.transitionDelay = i * 110 + 'ms'; });
+  requestAnimationFrame(() => requestAnimationFrame(() => { svg.classList.add('rtt-go'); blocks.forEach(b => b.classList.add('rtt-go')); }));
+}
+
+/* ================================================================= STEPS */
+function steps(section) {
+  const blocks = titled(section);
+  if (!blocks.length) return;
+  const nums = blocks.map((b, i) => {
+    const f = face(b); f.classList.add('rtt-step');
+    const n = el('span', 'rtt-num'); n.textContent = SETTINGS.steps.firstNumber + i; n.setAttribute('aria-hidden', 'true'); f.prepend(n);
+    return n;
+  });
+  const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('class', 'rtt-line'); svg.setAttribute('aria-hidden', 'true');
+  const [guide, line] = ['rgba(47,134,246,.2)', C.line].map(c => { const p = document.createElementNS(NS, 'path'); p.setAttribute('stroke', c); svg.append(p); return p; });
+  section.insertBefore(svg, section.querySelector(':scope > .content-wrapper'));
+  let len = 1, at = [], first = 0, last = 1;
+  function lay() {
+    /* stacked in one column (phones): words sit beside the line, never on top of it */
+    const xs = blocks.map(b => box(b).left);
+    section.classList.toggle('rtt-column', blocks.length > 1 && Math.max(...xs) - Math.min(...xs) < 8);
+    const R = box(section), pts = nums.map(n => { const r = box(n); return [r.left - R.left + r.width / 2, r.top - R.top + r.height / 2]; });
+    let d = `M${pts[0]}`; at = [0];
+    for (let i = 1; i < pts.length; i++) {
+      const [x, y] = pts[i - 1], [X, Y] = pts[i];
+      /* same row or same column: straight. New row: down the gap between the rows, then across. */
+      if (Math.abs(Y - y) < 30 || Math.abs(X - x) < 30) d += `L${X} ${Y}`;
+      else { const g = Y - 44; d += `C${x + 70} ${y + 40} ${x} ${g} ${(x + X) / 2} ${g}S${X} ${g - 6} ${X} ${Y}`; }
+      line.setAttribute('d', d); at.push(line.getTotalLength());
+    }
+    guide.setAttribute('d', d); line.setAttribute('d', d);
+    len = Math.max(1, line.getTotalLength()); line.style.strokeDasharray = len;
+    first = pts[0][1]; last = pts[pts.length - 1][1];
+  }
+  function tick() {
+    const r = box(section);
+    if (r.top > vh() || r.bottom < 0) return;
+    /* all on one row: draw across while the row climbs the window. Otherwise follow the scroll down. */
+    const flat = last - first < 60, y = vh() * .74 - r.top - first;
+    const p = calm ? 1 : clamp(flat ? y / (vh() * .34) : y / (last - first));
+    line.style.strokeDashoffset = len * (1 - p);
+    nums.forEach((n, i) => n.classList.toggle('rtt-on2', y > 0 && len * p >= at[i] - 2 || calm));
+  }
+  onSize.push(lay); onScroll.push(tick);
+  new ResizeObserver(() => { lay(); ask(); }).observe(section);
+}
+
+/* ================================================================= CARDS */
+function cards(section) {
+  titled(section).forEach((b, i) => {
+    const f = face(b), links = f.querySelectorAll('a[href]');
+    f.classList.add('rtt-card');
+    if (links.length === 1) { links[0].classList.add('rtt-whole'); f.classList.add('rtt-link'); }
+    arrive(b, i);
+  });
+}
+
+/* ================================================================ QUOTES */
+function quotes(section) {
+  [...section.querySelectorAll(Q.text)].filter(b => !b.querySelector('h1,h2,h3')).forEach((b, i) => {
+    const f = face(b); f.classList.add('rtt-note');
+    const turn = [-.8, .6, -.4, .9][i % 4];
+    if (calm) f.style.transform = `rotate(${turn}deg)`; else arrive(b, i, turn);
+  });
+}
+
+/* ================================================================= LOGOS */
+function logos(section) { [...section.querySelectorAll(Q.image)].forEach((b, i) => arrive(b, i)); }
+
 /* ================================================================= START */
 function start() {
-  const groups = { walk: [], film: [], 'blue-line': [], books: [], results: [], doors: [], rise: [] };
+  const groups = { walk: [], film: [], 'blue-line': [], books: [], results: [], doors: [],
+    hero: [], steps: [], cards: [], quotes: [], logos: [], rise: [] };
   for (const s of document.querySelectorAll('section[id]')) {
-    const m = s.id.match(/^(walk|film|blue-line|books|results|doors|rise)(?:-\d+)?$/);
+    const m = s.id.match(/^(walk|film|blue-line|books|results|doors|hero|steps|cards|quotes|logos|rise)(?:-\d+)?$/);
     if (m) groups[m[1]].push(s);
   }
   if (!Object.values(groups).some(g => g.length)) return;    // nothing named on this page: do nothing at all
@@ -444,7 +570,8 @@ function start() {
   /* Each effect stands alone. If one ever fails, the page and the others carry on. */
   const safely = (name, f) => { try { f(); } catch (e) { console.warn('[Ready to Tell] ' + name + ' was skipped:', e); } };
   if (groups.walk.length) safely('walk', () => walk(groups.walk));
-  for (const [name, f] of [['film', film], ['blue-line', blueLine], ['books', books], ['results', results], ['doors', doors], ['rise', rise]])
+  for (const [name, f] of [['film', film], ['blue-line', blueLine], ['books', books], ['results', results], ['doors', doors],
+    ['hero', hero], ['steps', steps], ['cards', cards], ['quotes', quotes], ['logos', logos], ['rise', rise]])
     for (const s of groups[name]) safely(name, () => f(s));
 
   if (SETTINGS.progressBar && !calm) {

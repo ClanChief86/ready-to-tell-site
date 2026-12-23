@@ -1,7 +1,23 @@
-# Handover: Ready to Tell website animations
+# Handover: the Ready to Tell website
 
-**Grant: give this file to your Claude and say, "Read this, then help me put it on a hidden Squarespace page."**
+**Grant: give this file to your Claude and say: "Read this, DESIGN.md and docs/site-plan.md. Then help me build the first page as a hidden Squarespace page."**
 Everything below is written so your Claude can pick up where Adam's left off.
+
+## What this covers
+
+The whole site, not only the home page.
+
+| File | What it gives you |
+|---|---|
+| `DESIGN.md` | The design guideline: colors, type, pictures, words, motion, and a checklist for each new page or animation |
+| `docs/site-plan.md` | Every page on rd2tell.com, the sections it needs, what to carry over, and what to ask Grant |
+| `docs/squarespace-setup.md` | How to put it on Squarespace, step by step |
+| `preview/` | Eleven working pages that show the layouts |
+| `animations/rtt.js` | The motion |
+
+**Suggested order:** Home, Workshops, Messiah? (its launch is January 1, 2027), Speaking, Partner, Resources, then the rest.
+
+If your Claude can't open this repo, add `HANDOVER.md`, `DESIGN.md` and `docs/site-plan.md` to a Claude Project so it reads them in every chat.
 
 ## The idea
 
@@ -29,6 +45,11 @@ This makes the site **easier** to edit than it is today. When we checked on Dece
 | `blue-line` | Photos and text, alternating left and right. Any number of photos. | A blue line draws itself from photo to photo |
 | `books` | One Image block per cover. Link each image to its Amazon page. | Covers start as a stack of spines, then turn to face you |
 | `results` | A text block where the number is on its own line, like `96%` | The number counts up and a bar fills under it |
+| `hero` | Heading, a line of text and buttons, at the top of an inside page | Words settle in and a blue line sweeps under them |
+| `steps` | One text block per step, each starting with a Heading 3 | Numbered steps joined by the blue line |
+| `cards` | One text block per card, each starting with a Heading 3. Add one link to make the whole card clickable. | Cards rise in turn |
+| `quotes` | One text block per quote, with no heading | Quotes settle like notes on a table |
+| `logos` | One Image block per logo, on white | Logos fade in one after another |
 | `doors` | One text block per door: a linked heading and a short line under it | Each one swings open like a door, and the whole door is clickable |
 | `rise` | Anything | The blocks glide up gently. Good for the other pages. |
 
@@ -36,7 +57,7 @@ Need one twice on a page? Add a number: `rise-1`, `rise-2`.
 
 **Book spines** take their color from the cover and their title from the image's alt text. Write alt text like `The Blue Line book cover`.
 
-**A new book** needs no code. Add an Image block with the cover to the `books` section. *Messiah* isn't in the preview because its cover wasn't on the Resources page.
+**A new book** needs no code. Add an Image block with the cover to the `books` section. *Messiah?* is in the preview. Its cover came from the live page and is small (400 by 604 pixels), so use Grant's original file on the real site.
 
 ## What's in the repo
 
@@ -44,10 +65,13 @@ Need one twice on a page? Add a number: `rise-1`, `rise-2`.
 animations/rtt.js        all of the motion, with settings at the top
 animations/walk/wide     70 pictures of the church walk, for computers (3.0 MB)
 animations/walk/phone    36 taller pictures, for phones (0.9 MB)
-preview/index.html       a stand-in for the Squarespace page, for checking the motion
-preview/images           sample photos and the real book covers
+preview/                 eleven stand-in pages, for checking the motion
+preview/images           sample photos, church logos and the real book covers
+DESIGN.md                the design guideline
+docs/site-plan.md        every page and how to build it
 docs/squarespace-setup.md
 docs/make-a-film.md
+tools/check.mjs          checks the work against DESIGN.md
 CLAUDE.md                rules Claude follows in this repo
 ```
 
@@ -58,11 +82,12 @@ The first preview loaded about 12 MB of pictures. This version loads 3 MB on a c
 | Grant says | Claude does |
 |---|---|
 | "Change the headline" | Nothing here. It's a text block in Squarespace. |
+| "Add a page" | Follow "Checklist: adding a page" in `DESIGN.md` |
 | "The walk is too long" | Lower `screensPerSection` in `SETTINGS.walk` |
 | "The books turn too slowly" | Lower `screens` in `SETTINGS.books` |
 | "Make the blue line thicker" | Raise `width` in `SETTINGS.blueLine` |
 | "Lose the line at the top of the window" | Set `progressBar` to `false` |
-| "I want a new kind of motion" | Add a function beside the others in `rtt.js`, give it a new anchor name, add it to the list in `start()`, add it to the preview page, and add a row to the table above |
+| "I want a new kind of motion" | Follow "Checklist: adding an animation" in `DESIGN.md` |
 
 ## Working together
 
@@ -76,18 +101,18 @@ To see the preview, download the repo, run `python3 -m http.server` in its main 
 
 ## What has been tested
 
-- The preview page at computer, tablet and phone sizes in Chrome, and with reduced motion turned on.
+- All eleven preview pages at computer and phone sizes in Chrome. The home page at tablet size too. Reduced motion on all eleven.
 - The church walk, 3D book and blue line on the real layout of a page from rd2tell.com, in desktop Chrome. That test ran in one browser tab. Nothing was saved to the site.
 
 ## What still needs checking on the hidden page
 
 - A real iPhone and a real Android phone
 - A real Squarespace Video block in the `film` section
-- The `results` and `doors` sections with real Squarespace text blocks
+- `results`, `doors`, `hero`, `steps`, `cards`, `quotes` and `logos` with real Squarespace blocks
 - How the page feels to edit. The motion turns itself off inside the editor, so you should see a plain page there.
 
 ## Before it can go live
 
 1. **Adam turns on the public link.** Squarespace can only load the code from a public address, and this repo is private right now. The steps are in the setup guide.
-2. **Grant builds the hidden page and approves it.**
+2. **Grant builds the hidden pages and approves them.**
 3. **The film gets Grant's own voice.** The narrator now is an AI stand-in.
