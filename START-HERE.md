@@ -4,6 +4,8 @@ You don't need to know code or AI to do this. Follow the steps in order. If you 
 
 **Nothing you do in steps 1 to 6 changes what visitors see**, as long as you stay on the hidden page.
 
+**See what you're building:** https://clanchief86.github.io/ready-to-tell-site/preview/index.html
+
 ## Who does what
 
 | Claude does | You do |
@@ -76,9 +78,24 @@ When Adam tells you the files changed, click **Sync now** on the GitHub files in
 
 If GitHub gives you trouble, open each file on GitHub, download it, and drag it into the project instead.
 
+### Your first message to Claude
+
+Start a chat in the project and paste this:
+
+```text
+I'm Grant Reed with Ready to Tell Ministries. I'm new to AI and I don't write code.
+Adam Gutierrez built a kit for my website, rd2tell.com:
+https://github.com/ClanChief86/ready-to-tell-site
+
+Read START-HERE.md, CLAUDE.md, HANDOVER.md, DESIGN.md, docs/site-plan.md
+and docs/squarespace-setup.md before you do anything.
+Tell me in a few plain sentences what we're building and what you must not touch.
+Then wait for me.
+```
+
 ## 5. Do one small test first
 
-Don't start with the home page. It's the hardest one. Start a chat in the project and paste this:
+Don't start with the home page. It's the hardest one. In the same chat, paste this:
 
 ```text
 Read START-HERE.md, DESIGN.md and docs/squarespace-setup.md.

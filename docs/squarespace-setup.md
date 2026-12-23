@@ -82,12 +82,9 @@ In the editor, move your mouse over a section and click **Edit Section** on the 
 
 `walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `doors`
 
-## 4. Turn on the public link (Adam, one time)
+## 4. The public link (already done)
 
-In the GitHub repo:
-
-1. **Settings > General > Change visibility > Public.** Anyone can then see the code. It holds no passwords, donor details or private notes.
-2. **Settings > Pages.** Choose **Deploy from a branch**, pick `live`, and save.
+Adam turned this on December 23, 2026. The repo is public and its web address runs from the `live` branch. There's nothing to do here.
 
 ## 5. Add one line of code
 

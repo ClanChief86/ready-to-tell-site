@@ -100,7 +100,9 @@ The first preview loaded about 12 MB of pictures. This version loads 3 MB on a c
 - To publish: check the preview, then merge `main` into `live`.
 - To undo: put `live` back to the last commit that worked.
 
-To see the preview, download the repo, run `python3 -m http.server` in its main folder, and open `localhost:8000/preview/`. Claude Code can do this for you.
+**See the preview:** https://clanchief86.github.io/ready-to-tell-site/preview/index.html
+
+That address shows the `live` version. To see changes that aren't published yet, download the repo, run `python3 -m http.server` in its main folder, and open `localhost:8000/preview/`. Claude Code can do this for you.
 
 ## What has been tested
 
@@ -120,7 +122,7 @@ The site already runs a Google Ads tag, a quiz fix, a welcome pop-up and site-wi
 
 ## Before it can go live
 
-1. **Adam turns on the public link.** Squarespace can only load the code from a public address, and this repo is private right now. The steps are in the setup guide.
+1. **The public link is on** (December 23, 2026). The repo is public, so never put anything private in it.
 2. **Grant builds the hidden pages and approves them.**
 3. **The Meet Dave film is uploaded to Squarespace** and plays on the page. The steps are in the setup guide.
 4. **Grant decides whether the welcome pop-up stays off the new home page.** It would cover the church walk.

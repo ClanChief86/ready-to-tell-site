@@ -14,7 +14,7 @@ Rules that always apply:
 6. **Leave Grant's working tools alone** (Heaven, the quiz, Gospel Presentations, Ask, Ready Check, Welcome, Look inside). Move their code as it is. Never rebuild them unless he asks.
 7. Keep it one plain JavaScript file with no build step and no outside libraries, so either of us can fix it.
 8. Keep the reduced-motion path working (`calm` in the code). Some visitors get sick from motion.
-9. Never commit passwords, API keys, donor details or anything from visitor forms.
+9. **This repo is public.** Never commit passwords, API keys, donor details or anything from visitor forms.
 10. **The Meet Dave film lives inside the site.** Upload it to Squarespace and play it on the page in a Video block. Never link it out to another tab, page or website.
 11. **Never clear or replace Grant's existing Code Injection or Custom CSS.** They hold his Google Ads tag, the quiz fix, the welcome pop-up and the site's styling. Add below them. Details are at the top of `docs/squarespace-setup.md`.
 12. Explain things in plain English. Neither owner is a developer. Grant is new to AI: give him one step at a time, tell him exactly what to click, and wait for him to say it's done. `START-HERE.md` is his guide.
