@@ -18,7 +18,7 @@ Home · Speaking · **Equipping** (Workshops, Messiah?, Resources) · **Free** (
 
 | Page | Preview | Sections, in order |
 |---|---|---|
-| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` · `film` (Dave) · `rise-1` mission · `cards` what we do · `blue-line` workshop · `results` · `quotes` Fruit from the Field · `books` · `rise-2` Meet Grant · `logos` churches · `doors` |
+| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` · `film` (Meet Dave, uploaded to Squarespace, plays on the page) · `rise-1` mission · `cards` what we do · `blue-line` workshop · `results` · `quotes` Fruit from the Field · `books` · `rise-2` Meet Grant · `logos` churches · `doors` |
 | **Workshops** `/workshops` | [workshops](../preview/workshops.html) | `hero` · `film` pastors video · `rise-1` a different kind of training, what people leave with · `steps` the morning · `cards` ongoing care · `rise-2` the story from Canada and two short videos · `quotes` · `rise-3` price and Accordion block with all seven questions · closing |
 | **Speaking** `/speaking` | [speaking](../preview/speaking.html) | `hero` · `blue-line` preaching, revival, men's events, each with its bullet list · `cards` coaching, something built for you · `quotes` · `rise-1` about Grant · closing with the honorarium note |
 | **Messiah?** `/messiah` | [messiah](../preview/messiah.html) | `books` with the title and one cover · `rise-1` how each side reads it · `rise-2` questions inside · Grant's "Look inside" reader · closing. Quiet page: see DESIGN.md |

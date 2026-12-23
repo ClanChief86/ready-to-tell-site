@@ -19,7 +19,7 @@ This example is the home page. For any other page, use its row in [site-plan.md]
 Add sections in this order, using regular Text, Button, Image and Video blocks. Don't use Code blocks. That's what keeps it easy to edit.
 
 1. Three sections for the walk. Put the words in the **left third** of each one, because the church sits on the right.
-2. A section with the film
+2. A section with the Meet Dave film, uploaded to Squarespace (steps below)
 3. The workshop, with photos and text alternating sides
 4. The books, one Image block per cover, all the same height
 5. The results
@@ -29,6 +29,21 @@ Add sections in this order, using regular Text, Button, Image and Video blocks. 
 The preview page has sample wording for all of it. Use it, change it or replace it.
 
 Set each section's background color and text color the way you like. The three walk sections are the exception: the church picture replaces their background, and their text shows in navy.
+
+### The Meet Dave film
+
+The film is housed inside the site and plays on the page. Visitors never leave to watch it.
+
+1. Download the [film with captions](make-a-film.md#the-dave-film) to your computer. It's about 31 MB.
+2. Add a **Video block** to the film section. Don't use an Image block with a link.
+3. In the block, **upload the file**. Don't paste a web address.
+4. Add `preview/images/film-poster.webp` as the featured image. If Squarespace won't take that file type, save it as a JPG first.
+5. Leave autoplay and loop off, and keep the player controls on.
+6. Press play on the page. A play button should show on the picture, and the film should play right there with no new tab.
+
+Squarespace gives every plan 30 minutes of video storage and allows files up to 500 MB in a Video block. This film uses about a minute and a half. (Squarespace help pages, checked December 23, 2026.)
+
+When Grant records the narration, upload the new version to the same block.
 
 ## 3. Name the sections
 

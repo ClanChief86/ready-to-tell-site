@@ -38,7 +38,7 @@ These names change as new versions come out, so ask Claude to check what's curre
 - [With captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/f4e3957d-9858-432e-bbea-8fcd3025a87f.mp4)
 - [Without captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/ab74339d-0d24-470f-b5d7-dc5a38290fb8.mp4)
 
-For the website, upload the film to YouTube or to Squarespace and use that copy in the Video block.
+For the website, download the film and upload the file to Squarespace, in the Video block on the home page. It has to play right there on the page. Don't link to the addresses above from the site, and don't use a YouTube copy there. The steps are in the [setup guide](squarespace-setup.md#the-meet-dave-film).
 
 ### Script, ready for Grant to record
 

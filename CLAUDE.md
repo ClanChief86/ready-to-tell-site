@@ -15,4 +15,5 @@ Rules that always apply:
 7. Keep it one plain JavaScript file with no build step and no outside libraries, so either of us can fix it.
 8. Keep the reduced-motion path working (`calm` in the code). Some visitors get sick from motion.
 9. Never commit passwords, API keys, donor details or anything from visitor forms.
-10. Explain things in plain English. Neither owner is a developer.
+10. **The Meet Dave film lives inside the site.** Upload it to Squarespace and play it on the page in a Video block. Never link it out to another tab, page or website.
+11. Explain things in plain English. Neither owner is a developer.

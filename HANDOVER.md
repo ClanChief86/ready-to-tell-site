@@ -41,7 +41,7 @@ This makes the site **easier** to edit than it is today. When we checked on Dece
 | Anchor link | Put these blocks in the section | What visitors see |
 |---|---|---|
 | `walk-1`, `walk-2`, `walk-3` | A text block on the **left** side, plus a button if you want one. Keep the three sections next to each other, first on the page. | They walk up the path, the blue line reaches the church, the doors open. Each section's words fade in and out. |
-| `film` | One Video block (or an image) with text beside it | The film tilts up and grows into place |
+| `film` | One Video block (or an image) with text beside it | The film tilts up and grows into place. It plays on the page and never opens another tab |
 | `blue-line` | Photos and text, alternating left and right. Any number of photos. | A blue line draws itself from photo to photo |
 | `books` | One Image block per cover. Link each image to its Amazon page. | Covers start as a stack of spines, then turn to face you |
 | `results` | A text block where the number is on its own line, like `96%` | The number counts up and a bar fills under it |
@@ -107,7 +107,7 @@ To see the preview, download the repo, run `python3 -m http.server` in its main 
 ## What still needs checking on the hidden page
 
 - A real iPhone and a real Android phone
-- A real Squarespace Video block in the `film` section
+- The Meet Dave film uploaded to a real Squarespace Video block in the `film` section: play button shows, plays on the page, no new tab
 - `results`, `doors`, `hero`, `steps`, `cards`, `quotes` and `logos` with real Squarespace blocks
 - How the page feels to edit. The motion turns itself off inside the editor, so you should see a plain page there.
 
@@ -115,4 +115,5 @@ To see the preview, download the repo, run `python3 -m http.server` in its main 
 
 1. **Adam turns on the public link.** Squarespace can only load the code from a public address, and this repo is private right now. The steps are in the setup guide.
 2. **Grant builds the hidden pages and approves them.**
-3. **The film gets Grant's own voice.** The narrator now is an AI stand-in.
+3. **The Meet Dave film is uploaded to Squarespace** and plays on the page. The steps are in the setup guide.
+4. **The film gets Grant's own voice.** The narrator now is an AI stand-in.

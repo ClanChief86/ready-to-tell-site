@@ -53,6 +53,7 @@ for (const p of pages) {
   const ids = [...h.matchAll(/<section id="([^"]+)"/g)].map(m => m[1]);
   for (const i of ids) if (!names.includes(i.replace(/-\d+$/, ''))) say(`section name "${i}" isn't one the code knows.`);
   if (new Set(ids).size !== ids.length) say('uses the same section name twice. Add a number, like rise-2.');
+  if (/<a\b[^>]*href="[^"]+\.(mp4|mov|m4v)/i.test(h)) say('links out to a film file. Films play on the page, in a Video block.');
   for (const m of h.matchAll(/<img\b[^>]*>/g)) if (!/alt="[^"]+"/.test(m[0])) say('has a picture with no alt text.');
   for (const m of h.matchAll(/(?:href|src)="([^"#:]+)"/g)) if (!has(join(root, 'preview', m[1]))) say(`points to ${m[1]}, which doesn't exist.`);
   if (p !== 'design-guide.html' && !plan.includes(`preview/${p}`)) say('isn\'t listed in docs/site-plan.md.');
