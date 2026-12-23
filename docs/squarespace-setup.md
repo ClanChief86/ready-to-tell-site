@@ -1,0 +1,70 @@
+# Putting the animations on Squarespace
+
+Grant does this part, with his Claude helping. **Work on a hidden page.** The live home page doesn't change until you decide it should.
+
+Squarespace moves its menus around now and then. If a name here doesn't match, look for the closest one.
+
+## 1. Make a hidden page
+
+In **Pages**, add a blank page under **Not Linked**. Call it `Home test`. Visitors won't find it in your menu.
+
+## 2. Build the sections with normal blocks
+
+Add sections in this order, using regular Text, Button, Image and Video blocks. Don't use Code blocks. That's what keeps it easy to edit.
+
+1. Three sections for the walk. Put the words in the **left third** of each one, because the church sits on the right.
+2. A section with the film
+3. The workshop, with photos and text alternating sides
+4. The books, one Image block per cover, all the same height
+5. The results
+6. The doors
+
+The preview page has sample wording for all of it. Use it, change it or replace it.
+
+Set each section's background color and text color the way you like. The three walk sections are the exception: the church picture replaces their background, and their text shows in navy.
+
+## 3. Name the sections
+
+Click a section, choose **Edit Section**, and find **Anchor Link**. Type the name exactly:
+
+`walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `doors`
+
+## 4. Turn on the public link (Adam, one time)
+
+In the GitHub repo:
+
+1. **Settings > General > Change visibility > Public.** Anyone can then see the code. It holds no passwords, donor details or private notes.
+2. **Settings > Pages.** Choose **Deploy from a branch**, pick `live`, and save.
+
+## 5. Add one line of code
+
+On the hidden page only: **Page Settings > Advanced > Page Header Code Injection**. Paste this and save:
+
+```html
+<script src="https://clanchief86.github.io/ready-to-tell-site/animations/rtt.js" defer></script>
+```
+
+You won't need to paste it again. When the code is updated and published, the page picks it up, usually within about 10 minutes.
+
+Code Injection needs a Squarespace Core plan or higher, or one of the older plans that included it.
+
+## 6. Look at it
+
+Open the page's address in a **private window**, signed out of Squarespace. The motion is turned off inside the editor on purpose.
+
+Then check it on your phone:
+
+- Can you read every headline over the picture?
+- Does every button and book go to the right place?
+- Does it feel smooth?
+
+## 7. Go live
+
+When you're happy with it, set the hidden page as your home page. Keep the old home page under Not Linked for a few weeks so you can switch back.
+
+## If something looks wrong
+
+- **Nothing moves:** make sure you're in a private window, the section names match exactly, and the public link from step 4 is on.
+- **One section is wrong:** take the name off that section. It goes back to normal and the rest keep working.
+- **Turn it all off:** delete the line from step 5.
+- **The editor won't load:** add `/safe` after `/config` in your editing address. That opens Squarespace with custom code turned off, so you can remove the line.

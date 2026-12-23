@@ -1,0 +1,54 @@
+# Making a claymation film the fast way
+
+You asked how the Dave film came together so quickly. The trick is that Claude runs Higgsfield directly. You stay in one conversation, and Claude makes the pictures, the moving scenes and the voice, then puts them together. No jumping between tools.
+
+## One-time setup
+
+1. Get a Higgsfield account. It runs on credits. The Dave film used about 473.
+2. In Claude, open your connectors and add Higgsfield.
+3. Ask Claude, "What's my Higgsfield balance?" If it answers, you're connected.
+
+## The recipe
+
+1. **Script.** About 200 words for 80 to 90 seconds, in 8 short scenes. One idea in each.
+2. **Cast and sets first.** Make one still picture of each character and place before any motion. Reuse those same pictures in every scene. That's what keeps Dave looking like Dave.
+3. **One moving scene per script line,** about 10 seconds each, starting from those stills.
+4. **Voice.** Record it yourself. Your conviction comes through in a way an AI voice doesn't. Use an AI voice only as a stand-in while you edit.
+5. **Put it together.** Fit each scene to the voice, then add captions and the end card.
+
+Ask Claude to show you the stills before it makes any video. Stills are cheap to redo and video isn't.
+
+## What we used
+
+- Higgsfield's `/faceless-video` recipe
+- Stills: `seedream_5_5`
+- Moving scenes: `minimax_h3`, 10 seconds each
+- Stand-in voice: `text2speech_v2` with an ElevenLabs voice. Send it plain words only. It read stage directions out loud.
+
+These names change as new versions come out, so ask Claude to check what's current.
+
+## A prompt to start with
+
+> Use my Higgsfield connection to make a claymation explainer film, about 90 seconds, widescreen. Use the /faceless-video recipe. Style: handmade clay figures in paper and cardboard sets, warm light, navy, cream and gold, with one glowing blue line running through every scene. Here is my script: [paste it]. First show me still pictures of the characters and sets, and tell me what it will cost. Don't make any video until I approve them.
+
+## The Dave film
+
+84 seconds, for believers. The one for church leaders is still to be made.
+
+- [With captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/f4e3957d-9858-432e-bbea-8fcd3025a87f.mp4)
+- [Without captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/ab74339d-0d24-470f-b5d7-dc5a38290fb8.mp4)
+
+For the website, upload the film to YouTube or to Squarespace and use that copy in the Video block.
+
+### Script, ready for Grant to record
+
+1. Every Sunday, the pastor preaches truth. In the third row, Dave takes in every word, then walks out and tells nobody.
+2. Monday morning, a coworker corners him with something that pastor once said, twisted out of context, and asks if he believes it.
+3. Dave believes there is a good answer somewhere, but nobody ever helped him practice, so he chuckles nervously and changes the subject.
+4. That question follows him home, and as the weeks go by, doubt grows louder, until Dave wonders if any of it is true.
+5. Ready to Tell Ministries shows ordinary believers a better way to talk about Jesus, without guilt, or a script, or a sales pitch.
+6. In one Saturday workshop, they discover the voice God gave them, write their own story, and practice sharing the gospel out loud.
+7. They learn to spot Blue Line moments, when a guarded heart turns curious, while books and a daily devotional keep them growing.
+8. So when Monday comes again, Dave leans in and shares what Jesus did for him, because now, he is ready to tell.
+
+End card: Be ready to tell your story. rd2tell.com
