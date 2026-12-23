@@ -2,7 +2,9 @@
 
 Every page on rd2tell.com as of December 23, 2026, and how to build it with normal Squarespace blocks and the section names from [DESIGN.md](../DESIGN.md).
 
-**Words:** copy the full wording from the live page. Preview pages use shortened sample wording to show the layout. Don't drop anything from a live page without asking Grant.
+**Words:** the preview pages carry Grant's wording from the live site, copied December 23, 2026. Compare with the live page before you build, and use the live page if they differ. Don't drop anything without asking Grant.
+
+**Changed on purpose in the preview:** Partner says real change doesn't happen "in a single morning" in place of "2.5 hours," because Workshops says 3.5. The sample blog post sends gifts to `rd2tell.com/give`. A few long paragraphs on Speaking, Partner and Before the Harvest are trimmed. Get the full versions from the live pages.
 
 **Order:** build each page under **Not Linked**, get Grant's OK, then swap it in at the same web address so old links keep working.
 
@@ -16,21 +18,21 @@ Home · Speaking · **Equipping** (Workshops, Messiah?, Resources) · **Free** (
 
 | Page | Preview | Sections, in order |
 |---|---|---|
-| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` · `film` (Dave) · `rise-1` mission · `blue-line` workshop · `results` · `quotes` Fruit from the Field · `books` · `rise-2` Meet Grant · `logos` churches · `doors` |
-| **Workshops** `/workshops` | [workshops](../preview/workshops.html) | `hero` · `film` pastors video · `rise-1` a different kind of training, what people leave with · `steps` the morning · two short videos in a plain section · `cards` ongoing care · `quotes`, plus the story from Canada · `rise-2` price and Accordion block with all seven questions · closing |
+| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` · `film` (Dave) · `rise-1` mission · `cards` what we do · `blue-line` workshop · `results` · `quotes` Fruit from the Field · `books` · `rise-2` Meet Grant · `logos` churches · `doors` |
+| **Workshops** `/workshops` | [workshops](../preview/workshops.html) | `hero` · `film` pastors video · `rise-1` a different kind of training, what people leave with · `steps` the morning · `cards` ongoing care · `rise-2` the story from Canada and two short videos · `quotes` · `rise-3` price and Accordion block with all seven questions · closing |
 | **Speaking** `/speaking` | [speaking](../preview/speaking.html) | `hero` · `blue-line` preaching, revival, men's events, each with its bullet list · `cards` coaching, something built for you · `quotes` · `rise-1` about Grant · closing with the honorarium note |
 | **Messiah?** `/messiah` | [messiah](../preview/messiah.html) | `books` with the title and one cover · `rise-1` how each side reads it · `rise-2` questions inside · Grant's "Look inside" reader · closing. Quiet page: see DESIGN.md |
 | **Resources** `/resources` | [resources](../preview/resources.html) | `hero` · `books` all five · `cards` one per book · `cards-2` free tools · `rise-1` find us online |
-| **Before the Harvest** `/before-the-harvest` | [before-the-harvest](../preview/before-the-harvest.html) | `hero` · `rise-1` people come to faith before the event · `steps` three phases · `rise-2` what it looks like in one life · `rise-3` this is for you if, and Accordion block with all six questions · closing |
-| **Partner** `/partner` | [partner](../preview/partner.html) | `hero` · `rise-1` why partnership · `cards` four levels, with the tax note · `rise-2` what every partnership includes · `steps` how it works · closing |
-| **About Grant** `/about-grant` | [about](../preview/about.html) | `hero` with his photo · `cards` formal training, all six · `rise-1` ministry experience · `steps` life-shaping experiences · `rise-2` author, personal life · `quotes` · closing |
-| **How Can I Help?** `/howcanihelp` | [help](../preview/help.html) | `hero` · `doors` give, pray, share · `cards` where a gift goes · `rise-1` how to pray, all four · closing |
-| **Give** `/give` | [help](../preview/help.html) | `hero` · `results` · `rise-1` what giving covers · closing with the Zeffy button |
-| **FAQs** `/faqs` | [contact](../preview/contact.html) | `hero` · one `rise` section with an Accordion block for each group: The Ministry, What We Offer, Accountability, Booking and Logistics |
-| **Contact** `/contact` | [contact](../preview/contact.html) | `hero` · `rise-1` with the Form block already on the page |
-| **Free devotional** `/40dayfreedownload` | use `resources` | `hero` with the download button · `books` one cover · `rise-1` meet Grant · `quotes` · closing |
+| **Before the Harvest** `/before-the-harvest` | [before-the-harvest](../preview/before-the-harvest.html) | `hero` · `rise-1` people come to faith before the event · `steps` three phases · `rise-2` what it looks like in one life · `rise-3` this is for you if, and Accordion block with all six questions · `rise-4` partnership, not passivity · closing |
+| **Partner** `/partner` | [partner](../preview/partner.html) | `hero` · `rise-1` why partnership · `cards` four levels, with the tax note · `rise-2` what every partnership includes · `steps` how it works · `rise-3` about Grant · closing |
+| **About Grant** `/about-grant` | [about](../preview/about.html) | `hero` with his photo · `rise-1` his calling · `steps` life-shaping experiences · `cards` formal training, all six · `rise-2` ministry experience, author, personal life · `quotes` · closing |
+| **How Can I Help?** `/howcanihelp` | [help](../preview/help.html) | `hero` · `doors` give, pray, share · `cards` where a gift goes · `rise-1` how to pray, all four · `rise-2` know a pastor · closing |
+| **Give** `/give` | [give](../preview/give.html) | `hero` · `results` · `rise-1` what giving covers · closing with the Zeffy button |
+| **FAQs** `/faqs` | [faqs](../preview/faqs.html) | `hero` · one `rise` section with an Accordion block for each group: The Ministry, What We Offer, Accountability, Booking and Logistics |
+| **Contact** `/contact` | [contact](../preview/contact.html) | `hero` · `rise-1` with the Form block already on the page · `cards` find us online |
+| **Free devotional** `/40dayfreedownload` | [devotional](../preview/devotional.html) | `hero` with the download button · `books` one cover · `rise-1` meet Grant · `quotes` · closing |
 | **Devotional signup** `/yourfaithvoice` | use `contact` | `hero` · `rise-1` with its Form block |
-| **Blog** `/blog` | none | Squarespace's own blog. Set the fonts and colors in Site Styles. No section names on posts. |
+| **Blog** `/blog` | [blog](../preview/blog.html), [one post](../preview/blog-post.html) | Keep Squarespace's own blog. The previews show the look to aim for in Site Styles. No motion inside posts. |
 | **Privacy Policy** `/privacy-policy` | none | Plain text. No motion. |
 
 "Closing" is a dark `rise` section: a short headline, one line, one or two buttons.
