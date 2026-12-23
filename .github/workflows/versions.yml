@@ -1,0 +1,16 @@
+name: Save a version
+# Every time the live copy is published, it gets the next number on the Releases page.
+on:
+  push:
+    branches: [live]
+permissions:
+  contents: write
+concurrency: versions
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: bash tools/version.sh save

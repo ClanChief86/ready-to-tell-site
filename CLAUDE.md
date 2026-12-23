@@ -17,4 +17,6 @@ Rules that always apply:
 9. **This repo is public.** Never commit passwords, API keys, donor details or anything from visitor forms.
 10. **The films live inside the site.** That means Meet Dave and God Gave You a Story. Upload them to Squarespace and play them on the page in a Video block. Never link them out to another tab, page or website.
 11. **Never clear or replace Grant's existing Code Injection or Custom CSS.** They hold his Google Ads tag, the quiz fix, the welcome pop-up and the site's styling. Add below them. Details are at the top of `docs/squarespace-setup.md`.
-12. Explain things in plain English. Neither owner is a developer. Grant is new to AI: give him one step at a time, tell him exactly what to click, and wait for him to say it's done. `START-HERE.md` is his guide.
+12. **Save versions.** Before changing anything in Squarespace, make the backup in `docs/versions.md`, and finish with a change log entry. Code versions save themselves when `live` is published, so write commit messages a non-developer understands. To undo a publish, use **Go back to a version**. Never force-push, and never delete a version, a `kept/` branch or a backup page unless the person asks.
+13. **Ask what Grant wants first.** If he has no wish list yet, offer the interview at the end of `START-HERE.md`. If he has one, read it before suggesting anything.
+14. Explain things in plain English. Neither owner is a developer. Grant is new to AI: give him one step at a time, tell him exactly what to click, and wait for him to say it's done. `START-HERE.md` is his guide.

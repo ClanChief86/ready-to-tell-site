@@ -11,6 +11,7 @@ Shared by Grant Reed and Adam Gutierrez. One folder, one version, both of us wor
 | [DESIGN.md](DESIGN.md) | Add a page, a section or an animation. **Read it first, every time.** |
 | [docs/site-plan.md](docs/site-plan.md) | See every page on the site and how to build it |
 | [docs/squarespace-setup.md](docs/squarespace-setup.md) | Put the animations on a Squarespace page, step by step |
+| [docs/versions.md](docs/versions.md) | **Undo something.** Go back to an earlier version |
 | [docs/make-a-film.md](docs/make-a-film.md) | Make a claymation film the fast way |
 | [preview/index.html](preview/index.html) | See the whole site moving before it goes live |
 | [preview/design-guide.html](preview/design-guide.html) | See every color, type size and motion working |

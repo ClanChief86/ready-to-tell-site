@@ -73,6 +73,8 @@ DESIGN.md                the design guideline
 docs/site-plan.md        every page and how to build it
 docs/squarespace-setup.md
 docs/make-a-film.md
+docs/versions.md         how to back up, and how to go back
+tools/version.sh         numbers each version (GitHub runs it)
 tools/check.mjs          checks the work against DESIGN.md
 START-HERE.md            Grant's setup guide, with model and effort
 CLAUDE.md                rules Claude follows in this repo
@@ -98,7 +100,8 @@ The first preview loaded about 12 MB of pictures. This version loads 3 MB on a c
 - Start by pulling the latest. Finish by pushing, with a plain sentence about what changed.
 - For anything bigger than a setting, use a branch and a pull request so the other person can look first.
 - To publish: check the preview, then merge `main` into `live`.
-- To undo: put `live` back to the last commit that worked.
+- Every publish gets a version number by itself: [Releases](https://github.com/ClanChief86/ready-to-tell-site/releases).
+- To undo: run [Go back to a version](https://github.com/ClanChief86/ready-to-tell-site/actions/workflows/go-back.yml) and type the number. Steps, and how to back up Squarespace, are in `docs/versions.md`.
 
 **See the preview:** https://clanchief86.github.io/ready-to-tell-site/preview/index.html
 

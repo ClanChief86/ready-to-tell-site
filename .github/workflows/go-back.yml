@@ -1,0 +1,24 @@
+name: Go back to a version
+# Actions > Go back to a version > Run workflow > type the number.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to go back to, like v3 (see the Releases page)"
+        required: true
+permissions:
+  contents: write
+  pages: write
+concurrency: versions
+jobs:
+  back:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}", VERSION: "${{ inputs.version }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - run: cp tools/version.sh /tmp/version.sh && bash /tmp/version.sh back "$VERSION"
+      - run: node tools/check.mjs || echo "::warning::The design check found something in this older version."
+      - run: bash /tmp/version.sh save
+      # GitHub doesn't rebuild the public address by itself after an automatic change.
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
