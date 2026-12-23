@@ -6,6 +6,7 @@ Shared by Grant Reed and Adam Gutierrez. One folder, one version, both of us wor
 
 | Open this | When you want to |
 |---|---|
+| [START-HERE.md](START-HERE.md) | **Grant, begin here.** Setup, which Claude model and effort to pick, and what to paste |
 | [HANDOVER.md](HANDOVER.md) | Bring your Claude up to speed. Give it this file first. |
 | [DESIGN.md](DESIGN.md) | Add a page, a section or an animation. **Read it first, every time.** |
 | [docs/site-plan.md](docs/site-plan.md) | See every page on the site and how to build it |

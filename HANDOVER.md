@@ -1,5 +1,7 @@
 # Handover: the Ready to Tell website
 
+**New to this? Open [START-HERE.md](START-HERE.md) first.** It covers setup, which Claude model and effort to pick, and what to paste.
+
 **Grant: give this file to your Claude and say: "Read this, DESIGN.md and docs/site-plan.md. Then help me build the first page as a hidden Squarespace page."**
 Everything below is written so your Claude can pick up where Adam's left off.
 
@@ -15,7 +17,7 @@ The whole site, not only the home page.
 | `preview/` | Sixteen working pages that show the layouts, with Grant's own wording |
 | `animations/rtt.js` | The motion |
 
-**Suggested order:** Home, Workshops, Messiah? (its launch is January 1, 2027), Speaking, Partner, Resources, then the rest.
+**Suggested order:** a small hidden test page, About Grant, Workshops, Home, then Speaking, Partner, Resources and Messiah?, then the rest. The home page is the hardest, so it isn't first. The live *Messiah?* page already works, so don't rush a new one for the January 1, 2027 launch.
 
 If your Claude can't open this repo, add `HANDOVER.md`, `DESIGN.md` and `docs/site-plan.md` to a Claude Project so it reads them in every chat.
 
@@ -72,6 +74,7 @@ docs/site-plan.md        every page and how to build it
 docs/squarespace-setup.md
 docs/make-a-film.md
 tools/check.mjs          checks the work against DESIGN.md
+START-HERE.md            Grant's setup guide, with model and effort
 CLAUDE.md                rules Claude follows in this repo
 ```
 
