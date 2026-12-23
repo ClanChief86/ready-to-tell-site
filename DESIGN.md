@@ -101,6 +101,8 @@ Motion explains or guides. If it only decorates, leave it out.
 - Scroll drives it. The visitor sets the pace and can go backward.
 - Words must be readable without waiting for motion.
 - When a visitor's device asks for reduced motion, show the finished state with no movement.
+- Every video shows a round white play button in the middle of its picture. Without one it looks like a photo. On Squarespace, use a Video block, not an Image block with a link.
+- Never show a photo wider than its file. For a photo that fills half the page, upload one at least 1,500 pixels wide.
 - No sound, no autoplay, nothing that takes over the scroll wheel.
 
 ### Which one do I use?

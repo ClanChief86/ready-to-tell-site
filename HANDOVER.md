@@ -57,7 +57,7 @@ Need one twice on a page? Add a number: `rise-1`, `rise-2`.
 
 **Book spines** take their color from the cover and their title from the image's alt text. Write alt text like `The Blue Line book cover`.
 
-**A new book** needs no code. Add an Image block with the cover to the `books` section. *Messiah?* is in the preview. The cover on the live page is small (400 by 604 pixels), so the preview uses a sharpened copy. Use Grant's original file on the real site.
+**A new book** needs no code. Add an Image block with the cover to the `books` section. *Messiah?* is in the preview. The cover on the live page is small (400 by 604 pixels), so the preview uses a sharpened copy. Use Grant's original file on the real site. The photos of Grant and the revival tent in the preview are small copies too, so they're shown small on purpose. Use the originals. The headshot on rd2tell.com is a screenshot 586 pixels wide, so ask Grant for the photographer's file.
 
 ## What's in the repo
 
