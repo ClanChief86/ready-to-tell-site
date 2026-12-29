@@ -55,3 +55,8 @@ header .ask{border:2px solid rgba(255,255,255,.75);border-radius:99px;padding:6p
 header nav a{white-space:nowrap}
 @media(max-width:1360px){header nav{gap:16px;font-size:15px}header .ask{padding:5px 13px}}
 @media(max-width:1120px){header nav{display:none}header details{display:block}}
+
+/* The question video on the home page: the question sits on the picture until someone presses play */
+.ask-video img{aspect-ratio:16/9}.ask-video .line{position:absolute;z-index:1;left:6%;top:9%;margin:0;width:56%;color:#fff;font:600 clamp(18px,2.35vw,34px)/1.25 Lora,Georgia,serif}
+.sqs-block-video .ask-video .play{inset:auto auto 9% 6%;margin:0}.ask-video.on .line{display:none}
+@media(max-width:767px){.ask-video .line{top:8%;width:64%;font-size:17px}.sqs-block-video .ask-video .play{width:58px;height:58px;bottom:8%}.ask-video .play svg{width:22px}}

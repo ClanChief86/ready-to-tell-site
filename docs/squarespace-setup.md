@@ -85,7 +85,17 @@ This one is already in Grant's own voice. It sits just above the doors on the ho
 2. Follow steps 2 to 6 above in its own section. Use `preview/images/film-story-poster.webp` as the featured image.
 3. Name the section `film-2`.
 
-Together the two films use about two minutes of the 30.
+### The film for pastors
+
+This one goes on the **Workshops** page, right after the top section.
+
+1. Download the [film with captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/9fe10cdf-fe6a-4076-b76c-ac6027377391.mp4). It's about 54 MB.
+2. Follow steps 2 to 6 above in its own section. Use `preview/images/film-pastor-poster.webp` as the featured image.
+3. Name the section `film`. The video of pastors talking about Grant comes next, and becomes `film-2`.
+
+The narrator is a stand-in. When Grant records it, upload the new version to the same block.
+
+Together the three films use about three and a half minutes of the 30.
 
 ## 3. Name the sections
 

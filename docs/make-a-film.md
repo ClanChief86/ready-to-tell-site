@@ -33,7 +33,7 @@ These names change as new versions come out, so ask Claude to check what's curre
 
 ## The Dave film
 
-84 seconds, for believers. The one for church leaders is still to be made.
+84 seconds, for believers.
 
 - [With captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/f4e3957d-9858-432e-bbea-8fcd3025a87f.mp4)
 - [Without captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/ab74339d-0d24-470f-b5d7-dc5a38290fb8.mp4)
@@ -73,3 +73,33 @@ God gave you a story. Are you ready to tell it? Because one day someone will ask
 - **Hold the last picture** until the voice finishes, then about two seconds more.
 - **Show the web address** while it's being said. Add words like that after the scene is made. Don't ask the video tool to draw them.
 - **Check the blue line's color.** Two scenes drifted toward teal and had to be corrected to `#2F86F6`.
+
+## The film for pastors
+
+84 seconds, made December 29, 2026 from the script Grant sent, with a few added lines. It uses the same Dave, coworker, pastor and sets. **The narrator is a stand-in, the same voice as Meet Dave. Grant should record it.**
+
+- [With captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/9fe10cdf-fe6a-4076-b76c-ac6027377391.mp4)
+- [Without captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/45d12d62-8391-44ce-bbff-9b182eef94cd.mp4)
+
+On the website it goes on the Workshops page, right after the top section. The steps are in the [setup guide](squarespace-setup.md#the-film-for-pastors).
+
+### Script, ready for Grant to record
+
+1. Pastor, every Sunday, you preach the gospel. Someone like Dave is in the third row, taking in every word.
+2. Then on Monday, a coworker leans over and asks him what he believes.
+3. Dave loves Jesus. He just doesn't know how to begin. So he smiles, changes the subject, and the moment is gone.
+4. He isn't ashamed. Nobody ever helped him practice.
+5. How many Daves are in your church?
+6. Ephesians 4 calls us to equip the saints. That's why we built the Everyday Evangelism Workshop.
+7. In one Saturday morning, your people find the voice God gave them. They write their story, and the gospel, in their own words. They learn to spot the moment a heart opens. And they practice out loud, with friends. No script. No guilt. No sales pitch.
+8. At one recent workshop, the number who felt confident sharing their faith went from 32 percent to 96.
+9. And you won't carry it alone. I'm there for you and your leaders, long after Saturday.
+10. So the next time someone asks, Dave doesn't change the subject. He leans in. He's ready to tell.
+11. Bring the Everyday Evangelism Workshop to your church. Find out how at rd2tell.com.
+
+### What worked, for next time
+
+- **Look at every still before making any motion.** Six of the nineteen needed a second try: a frown, an extra pastor, an arm in the wrong place. A still costs about 1.5 credits. A moving scene costs about 2 credits a second.
+- **If a scene is refused twice for no clear reason,** change the picture, not just the words.
+- **The blue line still drifts toward teal** once it moves. Plan on correcting the color afterward.
+

@@ -20,9 +20,9 @@ Every page on rd2tell.com as of December 29, 2026, and how to build it with norm
 
 | Page | Preview | Sections, in order |
 |---|---|---|
-| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` good news, we preach it, we help you tell it · `doors` where would you like to start · `rise-1` not sure what you believe about God · `blue-line` Grant's preaching, real photos · `quotes` from people who heard him · `rise-2` One Million, photo background · `film` Meet Dave (uploaded to Squarespace, plays on the page) · `blue-line-2` workshop · `results` · `quotes-2` Fruit from the Field · `books` · `rise-3` Meet Grant · `logos` · `film-2` God gave you a story (Grant's voice, uploaded to Squarespace, plays on the page) · closing |
+| **Home** `/home` | [index](../preview/index.html) | `walk-1` to `walk-3` good news, we preach it, we help you tell it · `doors` where would you like to start · `film-3` one honest question about eternity (Grant's first question video, not recorded yet) · `blue-line` Grant's preaching, real photos · `quotes` from people who heard him · `rise-2` One Million, photo background · `film` Meet Dave (uploaded to Squarespace, plays on the page) · `blue-line-2` workshop · `results` · `quotes-2` Fruit from the Field · `books` · `rise-3` Meet Grant · `logos` · `film-2` God gave you a story (Grant's voice, uploaded to Squarespace, plays on the page) · closing |
 | **One Million** `/onemillion` | [onemillion](../preview/onemillion.html) | For anyone who wants to help reach a million people in one day. Next step: pick a way to help. `hero` with a photo background · `cards` media, give, pray · `rise-1` pray with us, all six · closing |
-| **Workshops** `/workshops` | [workshops](../preview/workshops.html) | `hero` · `film` pastors video · `rise-1` a different kind of training, what people leave with · `steps` the morning · `cards` ongoing care · `rise-2` the story from Canada and two short videos · `quotes` · `rise-3` price and Accordion block with all seven questions · closing |
+| **Workshops** `/workshops` | [workshops](../preview/workshops.html) | `hero` · `film` the film for pastors (uploaded to Squarespace, plays on the page) · `film-2` hear from pastors · `rise-1` a different kind of training, what people leave with · `steps` the morning · `cards` ongoing care · `rise-2` the story from Canada and two short videos · `quotes` · `cards-2` two ways to train your people · `rise-3` price and Accordion block with all seven questions · closing |
 | **Speaking** `/speaking` | [speaking](../preview/speaking.html) | `hero` · `blue-line` preaching, revival, men\'s events, each with its bullet list · `quotes` with names · `cards` coaching, something built for you · `rise-1` about Grant · closing with the honorarium note |
 | **Messiah?** `/messiah` | [messiah](../preview/messiah.html) | `books` with the title and one cover · `rise-1` how each side reads it · `rise-2` questions inside · Grant's "Look inside" reader · closing. Quiet page: see DESIGN.md |
 | **Resources** `/resources` | [resources](../preview/resources.html) | `hero` · `books` all five · `cards` one per book · `cards-2` free tools · `rise-1` find us online |
@@ -122,3 +122,12 @@ Grant asked for two things after he and Katie went through the preview:
 2. **A clearer way to reach the lost directly.** "Questions about God?" is on every page, the first door goes to `/heaven`, and the home page has its own section for someone who isn't a believer.
 
 Brought over from his live site: One Million, the new Give page, the Kindle pre-order link, and the Prayer Tree, 12 Days and Texting Terms pages.
+
+Later the same day, Grant shared where the ministry is heading, and the preview follows it:
+
+3. **Media carries the gospel straight to the lost.** The home page now opens that conversation with a video, built around one question about eternity. The slot is ready. The video isn't recorded yet, so the picture and the question on it are stand-ins. Grant's own example: an engaging question or idea on YouTube that helps people think about eternity.
+4. **The workshop grows into training that leaders run themselves.** Grant expects to lead only a limited number in person each year. The Workshops page now shows two paths: Grant comes to you, and your leaders teach it. The second is marked "in the works" because the online training doesn't exist yet. Don't put a price, a date or a number of workshops on the page until Grant gives them.
+
+**The wording in both sections is new, so Grant needs to approve it.**
+
+**When the question videos start:** post each one on YouTube, and put the best one in the home page slot. When there are four or more, build a Watch page and add it to the menu. Keep each to one question, with "Talk it through" or "Text Grant" as the only next step.
