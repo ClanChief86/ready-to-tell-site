@@ -14,7 +14,7 @@ The whole site, not only the home page.
 | `DESIGN.md` | The design guideline: colors, type, pictures, words, motion, and a checklist for each new page or animation |
 | `docs/site-plan.md` | Every page on rd2tell.com, the sections it needs, what to carry over, and what to ask Grant |
 | `docs/squarespace-setup.md` | How to put it on Squarespace, step by step |
-| `preview/` | Sixteen working pages that show the layouts, with Grant's own wording |
+| `preview/` | Seventeen working pages that show the layouts, with Grant's own wording |
 | `animations/rtt.js` | The motion |
 
 **Suggested order:** a small hidden test page, About Grant, Workshops, Home, then Speaking, Partner, Resources and Messiah?, then the rest. The home page is the hardest, so it isn't first. The live *Messiah?* page already works, so don't rush a new one for the January 1, 2027 launch.
@@ -67,7 +67,7 @@ Need one twice on a page? Add a number: `rise-1`, `rise-2`.
 animations/rtt.js        all of the motion, with settings at the top
 animations/walk/wide     70 pictures of the church walk, for computers (3.0 MB)
 animations/walk/phone    36 taller pictures, for phones (0.9 MB)
-preview/                 sixteen stand-in pages, for checking the motion
+preview/                 seventeen stand-in pages, for checking the motion
 preview/images           sample photos, church logos and the real book covers
 DESIGN.md                the design guideline
 docs/site-plan.md        every page and how to build it
@@ -109,7 +109,7 @@ That address shows the `live` version. To see changes that aren't published yet,
 
 ## What has been tested
 
-- All sixteen preview pages at computer and phone sizes in Chrome. The home page at tablet size too. Reduced motion on all sixteen.
+- All seventeen preview pages at computer and phone sizes in Chrome. The home page at tablet size too. Reduced motion on all seventeen.
 - The church walk, 3D book and blue line on the real layout of a page from rd2tell.com, in desktop Chrome. That test ran in one browser tab. Nothing was saved to the site.
 
 ## What still needs checking on the hidden page

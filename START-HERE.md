@@ -216,7 +216,7 @@ Grant, you can skip this part. It tells Claude how to run step 5.
 
 **Part 3: The new preview** (open https://clanchief86.github.io/ready-to-tell-site/preview/index.html)
 
-Go one page at a time: Home, Workshops, Speaking, About Grant, Resources, *Messiah?*, Partner, Give. For each, ask: **What do you like? What don't you like? What would you change?** On the home page, ask separately about the church walk, the two films, the blue line, the books and the doors.
+Go one page at a time: Home, Speaking, Workshops, One Million, About Grant, Resources, *Messiah?*, Partner, Give. For each, ask: **What do you like? What don't you like? What would you change?** On the home page, ask separately about the church walk, the two films, the blue line, the books and the doors.
 
 10. Is there too much movement, too little, or is it about right?
 11. Do the colors, photos and lettering feel like you?

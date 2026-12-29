@@ -66,6 +66,10 @@ Two typefaces. Both are already set in Squarespace.
 
 **Buttons:** one main button per section, plus at most one outlined button. Navy on light sections, white on dark. Say what happens: "Text Grant," "See the workshop." Never "Click here" or "Learn more." At least 44 px tall.
 
+**Photo backgrounds:** one per page at most, on a dark section, with a navy overlay strong enough to read white words. Use a real photo from the ministry.
+
+**Someone who isn't a believer may land on any page.** Keep "Questions about God?" in the menu everywhere. On the home page, speak to that person directly and early, in plain words, with a real person to text.
+
 ## Pictures
 
 **Story pictures** are handmade clay and paper: matte clay people, felt grass, cardboard edges, warm late-afternoon light. Dave wears a mustard cardigan over a rust shirt. One glowing blue line runs through the scene. Prompt to start from:
@@ -121,13 +125,14 @@ Motion explains or guides. If it only decorates, leave it out.
 | `results` | 1 to 3 percentages with a source | Prices or counts |
 | `books` | Book covers | Other products |
 | `logos` | Churches who said yes to being shown | |
-| `doors` | One question with 2 to 4 answers, near the end | A menu |
+| `doors` | One question with 2 to 4 answers. On the home page, right after the walk. On other pages, near the end | A menu |
 | `rise` | Everything else | |
 
 ## Pages that need special care
 
 - ***Messiah?*** is written for Jewish readers, honest skeptics and Christians together. Keep it quiet: deep navy, the book, and `rise`. No church walk, no clay figures, no crosses, no `hero` sweep. Use the names Grant uses on the page, such as Yeshua and the Hebrew Bible.
 - **Heaven** is a conversation with someone who may be hurting. No motion around it, no pop-ups, nothing for sale. Never remove its crisis notice.
+- **The Prayer Tree** shows real people's first names. Never copy, quote or screenshot them.
 - **Give:** no pressure and no guilt. Keep the tax wording exactly as Grant has it.
 - **Privacy, forms and prices:** never change the wording without Grant.
 
