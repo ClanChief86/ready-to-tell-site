@@ -73,6 +73,8 @@ Where the preview shows two buttons side by side, use two Button blocks.
 
 The preview page has sample wording for all of it. Use it, change it or replace it.
 
+**Colors:** in **Edit Section**, pick the plain **Bright** theme (not Bright Bold or Bright Inverse) for every navy section. The Dark themes show near-black on this site, not navy, unless you change them in Site Styles. The light themes show plain white, so set cream in Site Styles if you want it.
+
 Set each section's background color and text color the way you like. The three walk sections are the exception: the church picture replaces their background, and their text shows in navy.
 
 ### The Meet Dave film
