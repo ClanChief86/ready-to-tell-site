@@ -87,6 +87,8 @@ const CSS = `
 .rtt-walk{z-index:1}.rtt-walk.rtt-first{z-index:0}
 .rtt-walk>.section-border,.rtt-walk .section-background{background:transparent!important}
 .rtt-walk .section-background>*,.rtt-walk .section-divider-display{display:none!important}
+/* the words share the screen with the church, so their size is capped whatever Site Styles says */
+.rtt-walk h1{font-size:clamp(38px,4.7vw,68px)!important;line-height:1.1!important}.rtt-walk h2{font-size:clamp(32px,3.7vw,52px)!important;line-height:1.12!important}
 .rtt-walk.rtt-live{min-height:var(--rtt-h)!important;align-items:flex-start!important}
 .rtt-walk.rtt-live>.content-wrapper{position:sticky!important;top:0;min-height:100vh;min-height:100svh;box-sizing:border-box;align-items:center}
 .rtt-ink :is(h1,h2,h3,h4,p,li){color:var(--rtt-ink)!important}

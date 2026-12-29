@@ -110,13 +110,13 @@ That address shows the `live` version. To see changes that aren't published yet,
 ## What has been tested
 
 - All seventeen preview pages at computer and phone sizes in Chrome. The home page at tablet size too. Reduced motion on all seventeen.
-- The church walk, 3D book and blue line on the real layout of a page from rd2tell.com, in desktop Chrome. That test ran in one browser tab. Nothing was saved to the site.
+- All twelve motions on Home and Workshops, rebuilt out of real Squarespace blocks copied from rd2tell.com's own pages, with the site's own fonts and styling, at computer and phone sizes (December 29, 2026). It ran in a throwaway browser. Nothing was saved to the site.
 
 ## What still needs checking on the hidden page
 
 - A real iPhone and a real Android phone
 - All three films uploaded to real Squarespace Video blocks (Meet Dave and God Gave You a Story on Home, the film for pastors on Workshops): play button shows, plays on the page, no new tab
-- `results`, `doors`, `hero`, `steps`, `cards`, `quotes` and `logos` with real Squarespace blocks
+- The same sections built by hand in the Squarespace editor. The test above copied Squarespace's blocks but didn't use the editor.
 - How the page feels to edit. The motion turns itself off inside the editor, so you should see a plain page there.
 
 ## Already in Grant's Squarespace

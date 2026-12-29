@@ -49,14 +49,27 @@ This example is the home page. For any other page, use its row in [site-plan.md]
 
 Add sections in this order, using regular Text, Button, Image and Video blocks. Don't use Code blocks. That's what keeps it easy to edit.
 
-1. Three sections for the walk. Put the words in the **left third** of each one, because the church sits on the right.
-2. A section with the Meet Dave film, uploaded to Squarespace (steps below)
-3. The workshop, with photos and text alternating sides
-4. The books, one Image block per cover, all the same height
-5. The results
-6. The rest of the home page, from the site plan
-7. Grant's film, God Gave You a Story, uploaded to Squarespace (steps below)
-8. The doors
+| # | Section | Name it |
+|---|---|---|
+| 1 | Three sections for the walk. Words in the **left third** of each, because the church sits on the right | `walk-1` `walk-2` `walk-3` |
+| 2 | Where would you like to start? Four text blocks in one row, each with one link | `doors` |
+| 3 | One honest question about eternity (steps below) | `film-3` |
+| 4 | Clear gospel preaching, with photos and text on alternating sides | `blue-line` |
+| 5 | From people who heard him preach | `quotes` |
+| 6 | One Million. In **Edit Section > Background**, add the tent photo, and darken it until white words are easy to read | `rise-2` |
+| 7 | The Meet Dave film (steps below) | `film` |
+| 8 | The workshop, with photos and text on alternating sides | `blue-line-2` |
+| 9 | The results. Put each percentage on its own line | `results` |
+| 10 | Fruit from the field | `quotes-2` |
+| 11 | The books, one Image block per cover, all the same height | `books` |
+| 12 | Meet Grant | `rise-3` |
+| 13 | Church logos | `logos` |
+| 14 | God Gave You a Story (steps below) | `film-2` |
+| 15 | The closing section | `rise-9` |
+
+Where the preview shows two buttons side by side, use two Button blocks.
+
+**Workshops page,** in order: `hero` · `film` the film for pastors · `film-2` hear from pastors · `rise-1` · `steps` · `cards` · `rise-2` · `quotes` · `cards-2` two ways to train · `rise-3` · `rise-9`
 
 The preview page has sample wording for all of it. Use it, change it or replace it.
 
@@ -71,7 +84,8 @@ The film is housed inside the site and plays on the page. Visitors never leave t
 3. In the block, **upload the file**. Don't paste a web address.
 4. Add `preview/images/film-poster.webp` as the featured image. If Squarespace won't take that file type, save it as a JPG first.
 5. Leave autoplay and loop off, and keep the player controls on.
-6. Press play on the page. A play button should show on the picture, and the film should play right there with no new tab.
+6. Drag the bottom edge of the block up until it hugs the video. Extra height shows as a white strip.
+7. Press play on the page. A play button should show on the picture, and the film should play right there with no new tab.
 
 Squarespace gives every plan 30 minutes of video storage and allows files up to 500 MB in a Video block. This film uses about a minute and a half. (Squarespace help pages, checked December 23, 2026.)
 
@@ -82,15 +96,21 @@ When Grant records the narration, upload the new version to the same block.
 This one is already in Grant's own voice. It sits just above the doors on the home page, because it ends with "Find your next step."
 
 1. Download the [film with captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/55ae7ca5-1ae2-4cb9-999a-443309308a48.mp4). It's about 27 MB.
-2. Follow steps 2 to 6 above in its own section. Use `preview/images/film-story-poster.webp` as the featured image.
+2. Follow steps 2 to 7 above in its own section. Use `preview/images/film-story-poster.webp` as the featured image.
 3. Name the section `film-2`.
+
+### One honest question about eternity
+
+Grant hasn't recorded this video yet. **Until he does,** use an Image block with `preview/images/question-poster.webp`. The question is already on the picture. The section moves the same way with a picture or a video.
+
+**Once it's recorded,** swap the Image block for a Video block. Paste the YouTube address or upload the file, and use the same picture as the featured image.
 
 ### The film for pastors
 
 This one goes on the **Workshops** page, right after the top section.
 
 1. Download the [film with captions](https://d2ol7oe51mr4n9.cloudfront.net/user_3F3Z1clvM8Xns6BiT8SHSJYLRJq/9fe10cdf-fe6a-4076-b76c-ac6027377391.mp4). It's about 54 MB.
-2. Follow steps 2 to 6 above in its own section. Use `preview/images/film-pastor-poster.webp` as the featured image.
+2. Follow steps 2 to 7 above in its own section. Use `preview/images/film-pastor-poster.webp` as the featured image.
 3. Name the section `film`. The video of pastors talking about Grant comes next, and becomes `film-2`.
 
 The narrator is a stand-in. When Grant records it, upload the new version to the same block.
@@ -101,7 +121,7 @@ Together the three films use about three and a half minutes of the 30.
 
 In the editor, move your mouse over a section and click **Edit Section** on the right. In the **Design** tab, **Anchor Link** is at the bottom. Type the name exactly, without the `#`:
 
-`walk-1` `walk-2` `walk-3` `film` `blue-line` `books` `results` `film-2` `doors`
+Use the names from the table in step 2. For other pages, the names are in [site-plan.md](site-plan.md). Each name can be used once on a page, which is why some have a number.
 
 ## 4. The public link (already done)
 

@@ -50,6 +50,7 @@ Two typefaces. Both are already set in Squarespace.
 | Body | Pontano Sans | 18 px | 17 px |
 | Smallest text allowed | Pontano Sans | 15 px | 15 px |
 
+- The script holds the walk's headlines to these sizes, so they never cover the church.
 - Set these once in Squarespace **Site Styles > Fonts**. Don't set sizes block by block.
 - The live pages now use five heading fonts (Adonis, Lora, Georgia, Pontano Sans and Inter). As each page moves over, it changes to Adonis.
 - Previews show Lora in place of Adonis, because Adonis is licensed through Squarespace.
