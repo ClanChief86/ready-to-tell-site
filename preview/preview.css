@@ -52,4 +52,6 @@ footer{background:var(--deep);color:var(--pale);padding:48px max(5vw,20px);font-
 /* One Million: a photo behind the words, with a navy overlay so they stay readable */
 .photo .section-background{background:linear-gradient(90deg,rgba(21,36,68,.92) 0,rgba(21,36,68,.72) 50%,rgba(21,36,68,.3) 100%),url("https://images.squarespace-cdn.com/content/v1/689fdd16bd507443e690ad5f/300e6e13-4ff6-4dc2-91b6-aef56f7f9c4d/Tent+Revival.webp?format=1500w") 50% 60%/cover,var(--navy)}
 header .ask{border:2px solid rgba(255,255,255,.75);border-radius:99px;padding:6px 16px}
-@media(max-width:1180px){header nav{gap:15px;font-size:15px}}
+header nav a{white-space:nowrap}
+@media(max-width:1360px){header nav{gap:16px;font-size:15px}header .ask{padding:5px 13px}}
+@media(max-width:1120px){header nav{display:none}header details{display:block}}
